@@ -1,6 +1,5 @@
 # Wiki Users
 
-
 The Wiki Module recognizes three types of people accessing the wiki:
 
 - [Visitors](#visitors)
@@ -15,7 +14,7 @@ add, edit, or delete articles.
 
 Visitors are also people who visit your wiki and are logged into your
 ExpressionEngine site but **are not** in a Member Group that is
-specified as wiki [[Users|users]] or [[Admins|admins]].
+specified as wiki [Users](#users) or [Admins](#administrators).
 
 > Note:: The Wiki Module does not allow anonymous visitors to contribute to the wiki.
 
@@ -23,11 +22,11 @@ specified as wiki [[Users|users]] or [[Admins|admins]].
 
 A User is a person who is logged into your ExpressionEngine site and
 belongs to a **Member Group** that is allowed to *use* the wiki. You can
-specify which Member Groups are users from the :doc:`Wiki Control
-Panel <wiki_cp>`.
+specify which Member Groups are users from the [Wiki Control
+Panel](wiki_cp).
 
-Users can add and edit articles and categories in the wiki using :doc:`Wiki
-Syntax <wiki_syntax>`.
+Users can add and edit articles and categories in the wiki using [Wiki
+Syntax](wiki_syntax.
 
 ## Administrators
 
