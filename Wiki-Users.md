@@ -3,11 +3,11 @@
 
 The Wiki Module recognizes three types of people accessing the wiki:
 
-- [[Visitors|##visitors]
-- [[Users|##users]]
-- [[Administrators|##admins]]
+- [[Visitors|visitors]
+- [[Users|users]]
+- [[Administrators|admins]]
 
-## Visitors
+## [Visitors][#visitors]
 
 Visitors are people who view your wiki and are not logged into your
 ExpressionEngine site. They can view and search the wiki but they cannot
@@ -19,7 +19,7 @@ specified as wiki [[Users|users]] or [[Admins|admins]].
 
 > Note:: The Wiki Module does not allow anonymous visitors to contribute to the wiki.
 
-## Users
+## [Users][users]
 
 A User is a person who is logged into your ExpressionEngine site and
 belongs to a **Member Group** that is allowed to *use* the wiki. You can
