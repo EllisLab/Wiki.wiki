@@ -5,7 +5,7 @@ The Wiki Module recognizes three types of people accessing the wiki:
 
 - [Visitors](#visitors)
 - [Users](#users)
-- [Administrators](#adminsistrators)
+- [Administrators](#administrators)
 
 ## Visitors
 
