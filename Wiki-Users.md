@@ -7,7 +7,7 @@ The Wiki Module recognizes three types of people accessing the wiki:
 - [[Users|users]]
 - [[Administrators|admins]]
 
-## Visitors
+## <a name="visitors">Visitors</a> 
 
 Visitors are people who view your wiki and are not logged into your
 ExpressionEngine site. They can view and search the wiki but they cannot
@@ -19,7 +19,7 @@ specified as wiki [[Users|users]] or [[Admins|admins]].
 
 > Note:: The Wiki Module does not allow anonymous visitors to contribute to the wiki.
 
-## [[Users|users]]
+## <a name="users">Users</a>
 
 A User is a person who is logged into your ExpressionEngine site and
 belongs to a **Member Group** that is allowed to *use* the wiki. You can
@@ -29,7 +29,7 @@ Panel <wiki_cp>`.
 Users can add and edit articles and categories in the wiki using :doc:`Wiki
 Syntax <wiki_syntax>`.
 
-## Administrators
+## <a name="administrators">Administrators</a>
 
 > **Note:** A Super Admin is always a Wiki Admin.
 
