@@ -7,26 +7,17 @@
 - [Conditional Variables](conditional_variables)
 - [{wiki:categories_list}]()
 
-This is the wrapper section that contains the header, sidebar, navigation, CSS, and the elements found in a standard HTML page including the CSS. It “wraps” around all the user editable content as outlined in the screencap below.
-
-
-
 This is the **wrapper** section that contains the header, sidebar,
 navigation, CSS, and the elements found in a standard HTML page
 including the CSS. It "wraps" around all the user editable content as
 outlined in the screencap below.
 
-
-
-.. |The Wiki Page section controls the highlighted area| image:: ../../images/wiki_page_highlight.jpg
-|The Wiki Page section controls the highlighted area|
+![wiki_page_highlight](https://cloud.githubusercontent.com/assets/1181219/10091003/ea337f92-6303-11e5-8e04-bb024fed0545.jpg)
 
 The variables available to the Wiki Page section are divided into the
 following broad categories:
 
-
 ## Single Variables
-
 
 ### elapsed_time
 
@@ -327,16 +318,13 @@ Checks to see if the current user is not a wiki admin.
 Checks to see if the wiki allows uploads and if the upload info is
 valid.
 
-### {wiki:categories_list}
-
+## {wiki:categories_list}
 
 This tag is used to display all the wiki's categories. Unlike the
-:ref:`{wiki:categories} <wiki_categories_tag>`
-tag, it is not affected by being put in an article page. It has the
-following parameters and variables available to it.
+[{wiki:categories}](wiki_categories_tag) tag, it is not affected by being put in an article page. It has the following parameters and variables available to it.
 
-{wiki:categories_list} | Parameters
-
+### {wiki:categories_list} Parameters
+***
 
 ### backspace=""
 
@@ -355,7 +343,7 @@ commas and <br />'s.
 This parameter lets you tell the wiki whether or not to display
 categories with no articles assigned to it. The possible values are:
 
--  **no**: Categories with no articles will not be displayed.
+Categories with no articles will not be displayed.
 
 ### style=""
 
@@ -367,15 +355,9 @@ using <ul> or render a list without any formatting. The values are:
 -  **nested**: renders the categories in a xhtml list with <ul>.
 -  **linear**: renders the categories with no formatting.
 
-For more information on nesting please see the :ref:`Style parameter
-<channel_categories_style>` in the Channel section of the User Guide.
 
-### {wiki:categories_list} | Variables
-
-
-### {wiki:categories_list} | Single Variables
-
-
+### {wiki:categories_list} Single Variables
+***
 
 ### path:view_category
 
@@ -393,8 +375,8 @@ Displays the category name.
 
 Determines how many nested layers down a category is.
 
-### {wiki:categories_list} | Conditional Variables
-
+### {wiki:categories_list} Conditional Variables
+***
 
 ### if depth
 
