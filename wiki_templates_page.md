@@ -98,7 +98,6 @@ The name of the 'Image' namespace.
 
 ### main_namespace
 
-
 	{main_namespace}
 
 The name of the 'Main' default namespace, which is where all articles
@@ -350,10 +349,11 @@ Categories with no articles will not be displayed.
 	{wiki:categories style=""}
 
 This will automatically nest the categories for you as standard xhtml
-using <ul> or render a list without any formatting. The values are:
+using &lt;ul> or render a list without any formatting. The values are:
 
--  **nested**: renders the categories in a xhtml list with <ul>.
--  **linear**: renders the categories with no formatting.
+- **nested**: renders the categories in a xhtml list with &lt;ul>.
+- **linear**: renders the categories with no formatting.
+
 
 
 ### {wiki:categories_list} Single Variables
