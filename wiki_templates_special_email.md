@@ -11,7 +11,7 @@ The email templates have the following variables available to it.
 ## Single Variables
 
 
-### revision\_date
+### revision_date
 
 	{revision_date format=""}
 
@@ -26,7 +26,7 @@ using ExpressionEngine's [Date Variable Formatting](/templates/date_variable_for
 
 Displays the article/page's Title.
 
-### revision\_id
+### revision_id
 
 	{revision_id}
 
@@ -44,35 +44,35 @@ Displays the Screen Name of the revision's author.
 
 This displays the email address of the revision's author.
 
-### revision\_notes
+### revision_notes
 
 	{revision_notes}
 
 This displays the revision's notes (if any).
 
-### path:view\_article
+### path:view_article
 
 	{path:view_article}
 
 Dislpays the URL to view the article.
 
-### path:view\_revision
+### path:view_revision
 
 	{path:view_revision}
 
 Displays the URL to view the revision.
 
-### path:open\_revision
+### path:open_revision
 
 	{path:open_revision}
 
 Displays the URL to Open the revision.
 
 > **Note:** Opening a revision approves it and makes it live. If you only
-	want to view a revision, use the `path:view\_revision`_ variable 
+	want to view a revision, use the `path:view_revision`_ variable 
 	instead.
 
-### path:close\_revision
+### path:close_revision
 
 	{path:close_revision}
 
