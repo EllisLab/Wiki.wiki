@@ -26,7 +26,7 @@ specify which Member Groups are users from the [Wiki Control
 Panel](wiki_cp).
 
 Users can add and edit articles and categories in the wiki using [Wiki
-Syntax](wiki_syntax.
+Syntax](wiki_syntax).
 
 ## Administrators
 
