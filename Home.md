@@ -8,9 +8,7 @@ Introduction
 
 The ExpressionEngine Wiki Module provides a powerful wiki that
 integrates seamlessly with ExpressionEngine. See [Getting Started with the Wiki](getting_started) 
-for a more detailed explanation of what a wiki is and what you can do with it.
-
-The Wiki Module is available only with a [purchased](https://store.ellislab.com/) ExpressionEngine license.
+for a more detailed explanation of what a wiki is and what you can do with it.  The Wiki Module requires the installation of ExpressionEngine to function.
 
 -  Integrates with ExpressionEngine's Membership Module
 -  Supports multiple wikis on a single ExpressionEngine installation
