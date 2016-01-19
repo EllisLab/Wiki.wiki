@@ -31,9 +31,10 @@ for a more detailed explanation of what a wiki is and what you can do with it.  
 First-Time Setup
 ****************
 
-1. If you have not already installed the Wiki Module, do so at
-   `Add-Ons --> Modules --> Wiki`.
-2. Click on **Wiki** to open the Wiki Module Control Panel and then [create a wiki and configure the preferences](wiki_cp).
+1. Upload the system/user/addons/wiki folder to your system/user/addons/ folder.
+2. Upload the themes/user/wiki_themes folder to your  themes/user/ folder.
+3. Login to your ExpressionEngine control panel and go to 'Developer Tools - Add-On Manager' and install the wiki.
+4. Click on **Wiki** to open the Wiki Module Control Panel and then [create a wiki and configure the preferences](wiki_cp).
 3. Go into the Templates section of your ExpressionEngine Control Panel.
    Create a Template Group specifically for your wiki and in the 'index'
    template place a tag with a format similar to:
