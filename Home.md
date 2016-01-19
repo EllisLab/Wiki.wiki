@@ -157,6 +157,7 @@ Update Notes
 - Version 3.0
 -- ExpressionEngine v3 compatible
 - Version 2.0
+-- ExpressionEngine v2 compatible
 -- Trailing Slashes Removed from URLs
 - Version 1.2
 -- Edit Previews
