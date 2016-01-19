@@ -66,7 +66,7 @@ you are using for your wiki as described above in the **First-Time Setup**
 instructions. The tag displays the wiki within the specified ExpressionEngine template.
 
 _Modifying the wiki's theme (visual design) is described in_
-   _the [Wiki Theme Template](wiki_templates) section of the User Guide._
+   _the [Wiki Theme Template](Wiki-Templates) section of the User Guide._
 
 Parameters
 ==========
@@ -119,7 +119,7 @@ themes/wiki_themes/ directory. The parameter specifies the name of your
 theme's folder and that folder's theme file. This means that a theme's
 folder and its main php file will match. For example the default theme
 structure is default/default.php so the parameter would be default. See
-the [Wiki Templates](wiki_templates) section for more information
+the [Wiki Templates](Wiki-Templates) section for more information
 on themes.
 
 wiki
@@ -135,9 +135,8 @@ You can only specify one wiki in this parameter.
 Control Panel and Templates
 ***************************
 
--  [Control Panel](wiki_cp)
--  [Setting Up Namespaces](wiki_cp_namespaces)
--  [Templates](wiki_templates)
+-  [Control Panel](Wiki-Control-Panel)
+-  [Templates](Wiki-Templates)
 
 **************
 Using the Wiki
@@ -146,10 +145,10 @@ Using the Wiki
 All page creation, category creation, and editing is done by users
 directly on the wiki using special **wiki syntax**.
 
--  [Getting Started with the Wiki](getting_started)
--  [Wiki Search](wiki_search)
--  [Wiki Syntax](<wiki_syntax)
--  [Wiki Users](wiki_users)
+-  [Getting Started with the Wiki](Getting-Started)
+-  [Wiki Search](Wiki-Search)
+-  [Wiki Syntax](Wiki-Syntax)
+-  [Wiki Users](Wiki-Users)
 
 ************
 Update Notes
