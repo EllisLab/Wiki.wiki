@@ -154,4 +154,13 @@ directly on the wiki using special **wiki syntax**.
 Update Notes
 ************
 
-See the [Wiki Module Update Notes](Update_Notes) page.
+- Version 3.0
+-- ExpressionEngine v3 compatible
+- Version 2.0
+-- Trailing Slashes Removed from URLs
+- Version 1.2
+-- Edit Previews
+-- Associated Pages, i.e. What Links Here?
+-- Uncategorized Pages
+- Version 1.1
+-- Namespace Support Added
