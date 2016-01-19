@@ -40,7 +40,7 @@ wiki's Full Name is "Joe's Wiki" your Short Name might be "joes_wiki."
 You can use either **XHTML** or **BBCode** in Wiki articles.
 
 To create pages, categories, and learn more about typical Wiki use
-please see the [Wiki syntax](wiki_syntax) documentation.
+please see the [Wiki syntax](Wiki-Syntax) documentation.
 
 ### File Upload Directory for Wiki
 
@@ -53,12 +53,12 @@ one.
 ### Administrator Groups
 
 Admins can Moderate, Lock, and Delete wiki articles in addition to all
-the User Group priviliges. Please see the [Wiki Users](wiki_users) section for details.
+the User Group privileges. Please see the [Wiki Users](Wiki-Users) section for details.
 
 ### User Groups
 
 These Member Groups have access to the wiki. They can add and edit
-articles and categories. Please see the [Wiki Users](wiki_users)
+articles and categories. Please see the [Wiki Users](Wiki-Users)
 section for details.
 
 ### Number of Revisions to Keep Per Article
@@ -75,7 +75,7 @@ person can modify an article in a 24 hour period.
 ### Email Addresses for Moderation Notifications
 
 When an article is moderated an email can be sent to alert Admins of the
-changes. Please see the [Wiki Users](wiki_users) section for
+changes. Please see the [Wiki Users](Wiki-Users) section for
 details.
 
 ### Namespaces
@@ -89,7 +89,7 @@ have a *Spanish* namespace and a *German* namespace as a way to organize
 and separate your content. You could have a different Member Group as
 the admin for each namespace.
 
-Please see the [Wiki Syntax, Namespaces](wiki_syntax_namespaces)
+Please see the [Wiki Syntax, Namespaces](Wiki-Syntax#namespaces)
 section for information on using namespaces on your wiki after
 configuring them.
 
