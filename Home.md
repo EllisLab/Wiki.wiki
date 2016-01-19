@@ -7,7 +7,7 @@ Introduction
 ************
 
 The ExpressionEngine Wiki Module provides a powerful wiki that
-integrates seamlessly with ExpressionEngine. See [Getting Started with the Wiki](getting_started) 
+integrates seamlessly with ExpressionEngine. See [Getting Started with the Wiki](Getting-Started) 
 for a more detailed explanation of what a wiki is and what you can do with it.  The Wiki Module requires the installation of ExpressionEngine to function.
 
 -  Integrates with ExpressionEngine's Membership Module
@@ -34,7 +34,7 @@ First-Time Setup
 1. Upload the system/user/addons/wiki folder to your system/user/addons/ folder.
 2. Upload the themes/user/wiki_themes folder to your  themes/user/ folder.
 3. Login to your ExpressionEngine control panel and go to 'Developer Tools - Add-On Manager' and install the wiki.
-4. Click on **Wiki** to open the Wiki Module Control Panel and then [create a wiki and configure the preferences](wiki_cp).
+4. Click on **Wiki** to open the Wiki Module Control Panel and then [create a wiki and configure the preferences](Wiki-Control-Panel).
 3. Go into the Templates section of your ExpressionEngine Control Panel.
    Create a Template Group specifically for your wiki and in the 'index'
    template place a tag with a format similar to:
@@ -154,4 +154,4 @@ directly on the wiki using special **wiki syntax**.
 Update Notes
 ************
 
-See the [Wiki Module Update Notes](wiki_update_notes) page.
+See the [Wiki Module Update Notes](Update_Notes) page.
