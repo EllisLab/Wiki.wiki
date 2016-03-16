@@ -154,6 +154,10 @@ directly on the wiki using special **wiki syntax**.
 Update Notes
 ************
 
+- Version 3.0.2
+-- Fixed an error when viewing the uncartagarized page that occurred due to a deprecated DISTINCT query. 
+- Version 3.0.1
+-- Added travis/composer.json for linting and lock file for this version.
 - Version 3.0
 -- ExpressionEngine v3 compatible
 - Version 2.0
