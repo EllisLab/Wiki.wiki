@@ -1,5 +1,5 @@
 ####
-This is the Wiki for Quantum Navigation and Position System.
+Wiki
 ####
 
 ************
