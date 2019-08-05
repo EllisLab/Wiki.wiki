@@ -4,7 +4,7 @@ This template determines how an article is displayed within the Wiki
 Page wrapper template as outlined below:
 
 
-![wiki_article_highlight](https://cloud.githubusercontent.com/assets/1181219/10090995/ea245f6c-6303-11e5-8372-d4c3dba60c73.jpg)
+![wiki_article_highlight](https://drive.google.com/open?id=1T2D-MtR5ykx3Qj8iQTdT_mCGK2EKbcHH)
 
 In addition to the variables in the [Wiki Page
 template](wiki_templates_page), the Article template has:
