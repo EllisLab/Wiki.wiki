@@ -3,6 +3,9 @@
 
 -  [Wiki Page](wiki_templates_page): This is the **wrapper**
    template that contains the header, sidebar and navigation.
+
+
+![https://assets.pokemon.com/assets/cms2/img/pokedex/full/606.png][img1]
 -  [Wiki Article](wiki_templates_article): Displays the article
    and a list of its assigned categories.
 -  [Wiki History](wiki_templates_history): Displays an article's
