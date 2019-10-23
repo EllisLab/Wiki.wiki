@@ -1,42 +1,36 @@
 ## Pokedex
 
+-  [Elgyem](https://www.pokemon.com/es/pokedex/elgyem): Posee un gran poder psíquico. Lo usa para comprimir el cerebro del enemigo y ocasionarle dolores de cabeza.
+
+
+![Elgyem](https://assets.pokemon.com/assets/cms2/img/pokedex/full/605.png)
+
+
+
 
 -  [Beheeyem](https://www.pokemon.com/es/pokedex/beheeyem): Parece que se comunica haciendo brillar sus dedos tricolores, pero nadie ha conseguido descifrar aún su patrón.
 
 
-![Beheeyem][assets.pokemon.com/assets/cms2/img/pokedex/full/606.png]
--  [Wiki Article](wiki_templates_article): Displays the article
-   and a list of its assigned categories.
--  [Wiki History](wiki_templates_history): Displays an article's
-   history.
--  [Wiki Edit](wiki_templates_edit): Displays a article's editing
-   interface.
--  [Wiki File](wiki_templates_file): Information about a single
-   uploaded file.
--  **Special sections**: Pages created dynamically by the wiki.
+![Beheeyem](https://assets.pokemon.com/assets/cms2/img/pokedex/full/606.png)
 
-   -  [Recent Changes](wiki_templates_special_recent_changes):
-      The most recently changed wiki articles.
-   -  [Categories](wiki_templates_special_categories): All wiki
-      categories.
-   -  [Titles](wiki_templates_special_titles): All wiki articles
-      by title.
-   -  [Uncategorized](wiki_templates_special_uncategorized):
-      Lists all uncategorized wiki articles.
-   -  [Search Results](wiki_templates_special_search_results):
-      Displays wiki search results.
-   -  [Files list](wiki_templates_special_files): Lists all of
-      the files uploaded to the wiki.
-   -  [Upload Form](wiki_templates_special_upload_form): Creates
-      the wiki's upload form.
-   -  [Associated
-      Pages](wiki_templates_special_associated_pages): Lists
-      pages that link to the current article.
 
--  [RSS and ATOM feeds](wiki_templates_special_feeds): The
-   templates used to generate the wiki's feeds.
--  [Wiki Email Moderation Message](wiki_templates_special_email):
-   Used to create the article moderator notification email body.
--  [Wiki Email Moderation Subject](wiki_templates_special_email):
-   Used to create the article moderator notification email subject.
--  Wiki Style: The stylesheet used by all of a theme's templates.
+-  [Pumpkaboo](https://www.pokemon.com/es/pokedex/pumpkaboo): En el interior de la calabaza reside un espíritu que ha permanecido atrapado en este mundo. Entra en acción al caer la noche.
+
+
+
+![Pumpkaboo](https://assets.pokemon.com/assets/cms2/img/pokedex/full/710.png)
+
+-  [Gourgeist](https://www.pokemon.com/es/pokedex/gourgeist): En las noches de luna nueva deambula por las calles de las ciudades y emite espeluznantes alaridos que maldicen a quienes los oyen.
+
+
+![Gourgeist](https://assets.pokemon.com/assets/cms2/img/pokedex/full/711.png)
+
+-  [Drilbur](https://www.pokemon.com/es/pokedex/drilbur): Cuando junta las garras y comienza a dar vueltas frenéticas, avanza bajo tierra a gran velocidad.
+
+
+![Drilbur](https://assets.pokemon.com/assets/cms2/img/pokedex/full/529.png)
+
+-  [Excadrill](https://www.pokemon.com/es/pokedex/excadrill): Su taladro ha evolucionado y es capaz de atravesar una lámina de hierro. Es muy útil para construir túneles.
+
+
+![Excadrill](https://assets.pokemon.com/assets/cms2/img/pokedex/full/530.png)
