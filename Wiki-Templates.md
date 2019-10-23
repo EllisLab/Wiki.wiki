@@ -1,7 +1,7 @@
 ## Pokedex
 
 
--  [Wiki Page](wiki_templates_page): This is the **wrapper**
+-  [Wiki Page](https://assets.pokemon.com/assets/cms2/img/pokedex/full/606.png): This is the **wrapper**
    template that contains the header, sidebar and navigation.
 
 
