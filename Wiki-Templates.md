@@ -1,11 +1,10 @@
 ## Pokedex
 
 
--  [Wiki Page](https://assets.pokemon.com/assets/cms2/img/pokedex/full/606.png): This is the **wrapper**
-   template that contains the header, sidebar and navigation.
+-  [Beheeyem](https://www.pokemon.com/es/pokedex/beheeyem): Parece que se comunica haciendo brillar sus dedos tricolores, pero nadie ha conseguido descifrar aún su patrón.
 
 
-![https://assets.pokemon.com/assets/cms2/img/pokedex/full/606.png][img1]
+![Beheeyem][https://assets.pokemon.com/assets/cms2/img/pokedex/full/606.png]
 -  [Wiki Article](wiki_templates_article): Displays the article
    and a list of its assigned categories.
 -  [Wiki History](wiki_templates_history): Displays an article's
