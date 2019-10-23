@@ -1,4 +1,4 @@
-## Templates
+## Pokedex
 
 
 -  [Wiki Page](wiki_templates_page): This is the **wrapper**
