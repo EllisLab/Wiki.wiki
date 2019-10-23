@@ -4,7 +4,7 @@
 -  [Beheeyem](https://www.pokemon.com/es/pokedex/beheeyem): Parece que se comunica haciendo brillar sus dedos tricolores, pero nadie ha conseguido descifrar aún su patrón.
 
 
-![Beheeyem]![https://assets.pokemon.com/assets/cms2/img/pokedex/full/606.png]
+![Beheeyem][assets.pokemon.com/assets/cms2/img/pokedex/full/606.png]
 -  [Wiki Article](wiki_templates_article): Displays the article
    and a list of its assigned categories.
 -  [Wiki History](wiki_templates_history): Displays an article's
