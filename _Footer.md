@@ -1,1 +1,0 @@
-![footage](https://geekzilla.tech/home/wp-content/uploads/2019/09/Webp.net-resizeimage-1920x1088.jpg)
