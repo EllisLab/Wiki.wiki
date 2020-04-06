@@ -1,5 +1,4 @@
 # Wiki File Template
-
 This template displays the information about a single file that has been
 uploaded to the wiki as outlined below:
 
