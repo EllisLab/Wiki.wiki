@@ -154,6 +154,11 @@ directly on the wiki using special **wiki syntax**.
 Update Notes
 ************
 
+See Readme: https://github.com/EllisLab/Wiki/#expressionengine-wiki
+
+Legacy Changelog
+****************
+
 - Version 3.0.2
 -- Fixed an error when viewing the uncartagarized page that occurred due to a deprecated DISTINCT query. 
 - Version 3.0.1
